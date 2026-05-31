@@ -1,3 +1,3 @@
 Welcome to the puppy wiki!
 
-please you the **tabs**.
+please use the **tabs**.
